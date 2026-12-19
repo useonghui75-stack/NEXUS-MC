@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/nexus_icon.png" alt="NEXUS MC Logo" width="180" />
+</p>
+
 # NEXUS MC — Next-Gen Minecraft Launcher & Local Server Studio
 
 **One Launcher. Infinite Possibilities.**
