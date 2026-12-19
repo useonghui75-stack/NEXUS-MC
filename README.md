@@ -19,6 +19,11 @@ NEXUS MC is an independent, open-source Python/PyQt5 Minecraft Launcher and inte
 | **Storage** | 10 GB free disk space | 20 GB+ SSD (for modpacks, worlds & backups) |
 | **Runtime** | Python 3.10+ & Java 8 / 17 / 21 | Python 3.11+ & OpenJDK 21 |
 
+
+## Screenshots
+
+![NEXUS MC Dashboard](assets/preview_home.png)
+
 ## Key Features
 - **Noctra-Inspired Minimalist Dark UI:** Clean top navigation, custom vector iconography, smooth page transitions, and a Ctrl+K Command Palette.
 - **Multi-Version & Loader Client Engine:** Supports Vanilla & Fabric releases/snapshots, isolated game directories, custom ServerIP:Custom quick-connect, and automatic Java runtime detection (Java 8 / 17 / 21+).
