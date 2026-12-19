@@ -26,3 +26,4 @@ NEXUS MC is an independent, open-source Python/PyQt5 Minecraft Launcher and inte
 
     sudo apt update && sudo apt install -y python3-pyqt5 python3-requests python3-psutil
     python3 main.py
+## IN BETA 
